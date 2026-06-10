@@ -1,0 +1,18 @@
+# Output generato (ogni utente lo rigenera localmente)
+kiro_news_dashboard.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
